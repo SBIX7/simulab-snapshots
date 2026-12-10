@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 7,
-  "exportedAt": "2026-12-10T11:02:51.742Z",
+  "revision": 8,
+  "exportedAt": "2026-12-10T11:03:42.943Z",
   "siteSettings": {
     "schemaVersion": 2,
     "layoutPreset": "editorial",
@@ -43,7 +43,7 @@
       "links": []
     },
     "assistant": {
-      "enabled": false,
+      "enabled": true,
       "name": "Assistant pédagogique",
       "welcomeMessage": "Posez votre question ou décrivez un phénomène scientifique pour explorer les simulations du catalogue.",
       "suggestions": []
@@ -67,9 +67,9 @@
       }
     ]
   },
-  "publishedVersion": 4,
+  "publishedVersion": 5,
   "catalog": {
-    "revision": 7,
+    "revision": 8,
     "simulations": [
       {
         "id": "d540cc55-54e0-4b55-9a08-225cdb98362f",
