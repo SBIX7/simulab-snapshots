@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 8,
-  "exportedAt": "2026-12-10T11:19:21.505Z",
+  "revision": 9,
+  "exportedAt": "2026-12-10T11:32:22.443Z",
   "siteSettings": {
     "schemaVersion": 2,
     "layoutPreset": "editorial",
@@ -69,12 +69,12 @@
   },
   "publishedVersion": 5,
   "catalog": {
-    "revision": 8,
+    "revision": 9,
     "simulations": [
       {
         "id": "d540cc55-54e0-4b55-9a08-225cdb98362f",
         "title": "BubbleWave — Simulateur EM Béton à Bulles",
-        "description": null,
+        "description": "Une plateforme de simulation et d’analyse électromagnétique permettant d’étudier la propagation des ondes hyperfréquences dans les matériaux hétérogènes et les structures multicouches. Elle combine des méthodes numériques avancées (FDTD, Maxwell-Garnett et TMM), des visualisations interactives et un copilote scientifique IA, **BimoWave**, pour analyser et optimiser le comportement électromagnétique des matériaux.",
         "authors": [
           "SBII Mohamed",
           "TOUIL Alae"
