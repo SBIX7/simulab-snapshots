@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "revision": 6,
-  "exportedAt": "2026-12-10T11:02:34.092Z",
+  "revision": 7,
+  "exportedAt": "2026-12-10T11:02:51.742Z",
   "catalogPath": "catalog.json",
-  "catalogSha256": "01e1326e558d0734e7cb476a52aa04ac2df66b872984bc8d37c61af626313352",
+  "catalogSha256": "c1acc12d658a425c1c602836a3eb6b05944cc127924a8be24eeb29f4ffda9d68",
   "assets": [
     {
       "sha256": "95b076a1a92acbc2e4821295d70313911fb50516c7226ff21e9851d8ba3404d7",
