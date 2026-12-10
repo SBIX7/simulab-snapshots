@@ -1,15 +1,8 @@
 {
   "schemaVersion": 2,
-  "revision": 9,
-  "exportedAt": "2026-12-10T11:32:22.443Z",
+  "revision": 10,
+  "exportedAt": "2026-12-10T11:33:01.546Z",
   "catalogPath": "catalog.json",
-  "catalogSha256": "90a0cb68ef82dadc517cd319d19beb020e10e55d1c92a23ea71dee146033982e",
-  "assets": [
-    {
-      "sha256": "95b076a1a92acbc2e4821295d70313911fb50516c7226ff21e9851d8ba3404d7",
-      "path": "assets/95b076a1a92acbc2e4821295d70313911fb50516c7226ff21e9851d8ba3404d7.webp",
-      "mimeType": "image/webp",
-      "bytes": 112012
-    }
-  ]
+  "catalogSha256": "a65374725a334c0adaafd7ce067b957fb5eced589de2749ea921edcb09ca1e2b",
+  "assets": []
 }
