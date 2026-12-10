@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "revision": 4,
+  "exportedAt": "2026-12-10T10:57:55.424Z",
+  "siteSettings": {
+    "schemaVersion": 2,
+    "layoutPreset": "editorial",
+    "identity": {
+      "brandName": "Portail",
+      "studioName": "Studio",
+      "professorTitle": "Simulations scientifiques",
+      "accent": "blue",
+      "logoUrl": null,
+      "faviconUrl": null
+    },
+    "hero": {
+      "eyebrow": "Un espace d’exploration scientifique",
+      "title": "La physique, au-delà des équations.",
+      "accentWord": "équations.",
+      "subtitle": "Explorez les phénomènes physiques grâce à des simulations interactives réalisées par les étudiants.",
+      "primaryCtaLabel": "Explorer les simulations",
+      "secondaryCtaLabel": "Demander à l’assistant",
+      "illustration": "field-lines",
+      "customIllustrationUrl": null
+    },
+    "catalogue": {
+      "eyebrow": "01 / Bibliothèque scientifique",
+      "title": "Explorer les simulations.",
+      "description": "",
+      "initialViewMode": "grid",
+      "density": "comfortable",
+      "featuredSimulationIds": []
+    },
+    "about": {
+      "professorName": "Pr Anass El Mamouni",
+      "photoUrl": null,
+      "bio": "Cette plateforme est une initiative du Pr Anass El Mamouni.",
+      "pedagogicalNote": "Les simulations s’exécutent de façon autonome sur leur propre hébergement externe."
+    },
+    "footer": {
+      "institution": "Portail de simulations scientifiques",
+      "contactEmail": null,
+      "links": []
+    },
+    "assistant": {
+      "enabled": false,
+      "name": "Assistant pédagogique",
+      "welcomeMessage": "Posez votre question ou décrivez un phénomène scientifique pour explorer les simulations du catalogue.",
+      "suggestions": []
+    },
+    "sections": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "catalogue",
+        "visible": true
+      },
+      {
+        "id": "about",
+        "visible": true
+      },
+      {
+        "id": "footer",
+        "visible": true
+      }
+    ]
+  },
+  "publishedVersion": 4,
+  "catalog": {
+    "revision": 4,
+    "simulations": [],
+    "categories": [],
+    "academicPrograms": [],
+    "academicYears": []
+  }
+}
