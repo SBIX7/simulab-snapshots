@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "revision": 14,
+  "exportedAt": "2026-12-11T02:02:06.758Z",
+  "siteSettings": {
+    "schemaVersion": 2,
+    "layoutPreset": "editorial",
+    "identity": {
+      "brandName": "Portail",
+      "studioName": "Studio",
+      "professorTitle": "Simulations scientifiques",
+      "accent": "blue",
+      "logoUrl": null,
+      "faviconUrl": null
+    },
+    "hero": {
+      "eyebrow": "Un espace d’exploration scientifique",
+      "title": "La physique, au-delà des équations.",
+      "accentWord": "équations.",
+      "subtitle": "Explorez les phénomènes physiques grâce à des simulations interactives réalisées par les étudiants.",
+      "primaryCtaLabel": "Explorer les simulations",
+      "secondaryCtaLabel": "Demander à l’assistant",
+      "illustration": "field-lines",
+      "customIllustrationUrl": null
+    },
+    "catalogue": {
+      "eyebrow": "01 / Bibliothèque scientifique",
+      "title": "Explorer les simulations.",
+      "description": "",
+      "initialViewMode": "grid",
+      "density": "comfortable",
+      "featuredSimulationIds": []
+    },
+    "about": {
+      "professorName": "Pr Anass El Mamouni",
+      "photoUrl": null,
+      "bio": "Cette plateforme est une initiative du Pr Anass El Mamouni.",
+      "pedagogicalNote": "Les simulations s’exécutent de façon autonome sur leur propre hébergement externe."
+    },
+    "footer": {
+      "institution": "Portail de simulations scientifiques",
+      "contactEmail": null,
+      "links": []
+    },
+    "assistant": {
+      "enabled": true,
+      "name": "Assistant pédagogique",
+      "welcomeMessage": "Posez votre question ou décrivez un phénomène scientifique pour explorer les simulations du catalogue.",
+      "suggestions": []
+    },
+    "sections": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "catalogue",
+        "visible": true
+      },
+      {
+        "id": "about",
+        "visible": true
+      },
+      {
+        "id": "footer",
+        "visible": true
+      }
+    ]
+  },
+  "publishedVersion": 7,
+  "catalog": {
+    "revision": 14,
+    "simulations": [
+      {
+        "id": "abb2cae8-2aa7-4ef5-b052-133be3644ff4",
+        "title": "WaveS",
+        "description": "",
+        "authors": null,
+        "url": "https://waves-pearl.vercel.app/#s=eyJ2IjoyLCJzaW0iOnsibGF5ZXJzIjpbeyJpZCI6Im81aTJ1YWR4IiwibWF0IjoicGx5d29vZCIsInRoaWNrbmVzcyI6MS42LCJlcHMiOjQsInNpZ21hIjowLjA1LCJjdXN0b21Nb2RlIjoiZXBzIn0seyJpZCI6ImhjODRxMGowIiwibWF0IjoibWFyYmxlIiwidGhpY2tuZXNzIjowLjQsImVwcyI6NCwic2lnbWEiOjAuMDUsImN1c3RvbU1vZGUiOiJlcHMifSx7ImlkIjoiaWJnMnc0eWUiLCJtYXQiOiJwbGFzdGVyYm9hcmQiLCJ0aGlja25lc3MiOjEuMywiZXBzIjo0LCJzaWdtYSI6MC4wNSwiY3VzdG9tTW9kZSI6ImVwcyJ9LHsiaWQiOiJzY29mdDB3ZyIsIm1hdCI6ImdsYXNzIiwidGhpY2tuZXNzIjowLjQsImVwcyI6NCwic2lnbWEiOjAuMDUsImN1c3RvbU1vZGUiOiJlcHMifV0sInNlbCI6MSwiZnJlcSI6NC44MiwiYW5nbGUiOjQ1LjUsInBvbCI6IlRNIn0sImxhbmciOiJmciIsInRoZW1lIjoibGlnaHQifQ",
+        "faviconUrl": null,
+        "categoryId": null,
+        "academicYearStart": null,
+        "academicProgramId": "0a19ac15-a419-4852-9f65-313da76e2def",
+        "displayOrder": 0,
+        "publishedAt": "2026-12-11T02:02:05.708266+00:00",
+        "preview": null
+      },
+      {
+        "id": "d540cc55-54e0-4b55-9a08-225cdb98362f",
+        "title": "BubbleWave — Simulateur EM Béton à Bulles",
+        "description": "Une plateforme de simulation et d’analyse électromagnétique permettant d’étudier la propagation des ondes hyperfréquences dans les matériaux hétérogènes et les structures multicouches. Elle combine des méthodes numériques avancées (FDTD, Maxwell-Garnett et TMM), des visualisations interactives et un copilote scientifique IA, **BimoWave**, pour analyser et optimiser le comportement électromagnétique des matériaux.",
+        "authors": [
+          "SBII Mohamed",
+          "TOUIL Alae"
+        ],
+        "url": "https://bubblewave.vercel.app/",
+        "faviconUrl": "https://bubblewave.vercel.app/favicon.svg",
+        "categoryId": null,
+        "academicYearStart": 2026,
+        "academicProgramId": "0a19ac15-a419-4852-9f65-313da76e2def",
+        "displayOrder": 0,
+        "publishedAt": "2026-12-10T11:02:30.287+00:00",
+        "preview": {
+          "url": "https://sbix7.github.io/simulab-snapshots/assets/95b076a1a92acbc2e4821295d70313911fb50516c7226ff21e9851d8ba3404d7.webp",
+          "width": 1600,
+          "height": 900,
+          "sha256": "95b076a1a92acbc2e4821295d70313911fb50516c7226ff21e9851d8ba3404d7"
+        }
+      }
+    ],
+    "categories": [],
+    "academicPrograms": [
+      {
+        "id": "0a19ac15-a419-4852-9f65-313da76e2def",
+        "name": "Génie Systèmes et Réseaux",
+        "description": null
+      }
+    ],
+    "academicYears": [
+      2026
+    ]
+  }
+}
