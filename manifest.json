@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "revision": 21,
-  "exportedAt": "2026-12-11T15:01:57.408Z",
-  "catalogPath": "catalogs/21-d204161fe61dba71422e5864d912f4462a102bc019af37970616ab261e22347a.json",
-  "catalogSha256": "d204161fe61dba71422e5864d912f4462a102bc019af37970616ab261e22347a",
+  "revision": 22,
+  "exportedAt": "2026-12-12T09:12:09.972Z",
+  "catalogPath": "catalogs/22-69ee401945cdb01f27c40ed77468d7007c0be617f11946f7a6a7c41b24104109.json",
+  "catalogSha256": "69ee401945cdb01f27c40ed77468d7007c0be617f11946f7a6a7c41b24104109",
   "assets": [
     {
       "sha256": "95b076a1a92acbc2e4821295d70313911fb50516c7226ff21e9851d8ba3404d7",
